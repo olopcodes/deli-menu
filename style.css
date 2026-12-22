@@ -14,6 +14,12 @@
 body {
     line-height: 1.5;
     background-color: var(--color-light);
+    font-family: "Nunito", sans-serif;
+    color: var(--color-dark);
+    display: grid;
+    align-items: center; /*center vertically*/
+    min-height: 100vh;
+    /* grid-template-rows: auto 1fr auto;  */
 }
 
 h1,
@@ -30,6 +36,7 @@ ul {
 a {
     display: inline-block;
     text-decoration: none;
+    color: inherit;
 }
 
 img {
@@ -41,4 +48,34 @@ button {
     all: unset;
     display: inline-block;
     cursor: pointer;
+}
+
+.wrapper {
+    max-width: calc((1440 / 16) * 1rem);
+    margin: 0 auto;
+}
+
+.main-heading {
+    font-family: "Playfair Display", serif;
+    text-align: center;
+    font-size: clamp(
+        2rem,
+        1.2571rem + 3.0476vw,
+        4rem
+    ); /*https://freshjuice.dev/tools/font-size-clamp-generator/*/
+}
+
+.logo-text {
+    font-weight: 600;
+    font-size: clamp(
+        1.15rem,
+        0.7714rem + 0.711429vw,
+        2rem
+    ); /*https://freshjuice.dev/tools/font-size-clamp-generator/*/
+}
+
+header .wrapper {
+    display: grid;
+    justify-content: flex-start;
+    align-items: center;
 }
