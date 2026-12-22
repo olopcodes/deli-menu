@@ -1,3 +1,9 @@
+:root {
+    --color-light: #fdf2d0;
+    --color-dark: #2a2118;
+    --color-accent: #0f6b4f;
+}
+
 /* reset ----------------- */
 * {
     box-sizing: border-box;
@@ -7,6 +13,7 @@
 
 body {
     line-height: 1.5;
+    background-color: var(--color-light);
 }
 
 h1,
